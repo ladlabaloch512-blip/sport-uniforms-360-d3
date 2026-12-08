@@ -29,10 +29,10 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45de
 .hero{position:relative;color:#fff}
 .hero>img{width:100%;height:min(62vh,520px);object-fit:cover}
 .hero-band{background:var(--blue);animation:d3band .55s ease both}
-@keyframes d3band{from{opacity:.01;transform:translateX(-30px)}to{opacity:1;transform:none}}
-@keyframes d3in-r{from{opacity:.01;transform:translateX(30px)}to{opacity:1;transform:none}}
-@keyframes d3in-l{from{opacity:.01;transform:translateX(-30px)}to{opacity:1;transform:none}}
-@keyframes d3cat{from{opacity:.01;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes d3band{from{transform:translateX(-30px)}to{transform:none}}
+@keyframes d3in-r{from{transform:translateX(30px)}to{transform:none}}
+@keyframes d3in-l{from{transform:translateX(-30px)}to{transform:none}}
+@keyframes d3cat{from{transform:translateY(12px)}to{transform:none}}
 .btn{border-radius:10px}
 .steps .step-n{border-radius:50%}
 .cat-list{display:grid;grid-template-columns:1fr;gap:0}
